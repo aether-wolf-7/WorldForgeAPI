@@ -1,0 +1,5 @@
+# Copy this file to .env and fill in your values
+
+OPENAI_API_KEY=your_openai_api_key_here
+DATABASE_URL=sqlite+aiosqlite:///./world_data.db
+

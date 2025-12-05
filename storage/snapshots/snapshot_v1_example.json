@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "world_data": {
+    "regions": [
+      {
+        "name": "Northern Plains",
+        "climate": "temperate",
+        "terrain": "plains",
+        "description": "Vast grasslands with scattered settlements and fertile soil",
+        "resources": [
+          {
+            "name": "Wheat",
+            "type": "food",
+            "abundance": "abundant",
+            "description": "Staple crop of the region"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Plainsburg",
+            "population": 5000,
+            "region": "Northern Plains",
+            "resources": ["Wheat"],
+            "factions": ["Merchant Guild"],
+            "description": "Trading hub and agricultural center"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "Wheat",
+        "type": "food",
+        "abundance": "abundant",
+        "description": "Staple crop of the region"
+      }
+    ],
+    "factions": [
+      {
+        "name": "Merchant Guild",
+        "type": "merchant",
+        "influence": 60,
+        "description": "Powerful trade organization controlling regional commerce"
+      }
+    ]
+  }
+}
+
